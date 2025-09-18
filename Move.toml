@@ -1,0 +1,15 @@
+[package]
+name = "Proof-of-AttendanceZKBadge–Privacy-focusedclasslogs"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "dd86b6e63d17a016011528f7907a304bdc5a1486f302c6542e32f599e6f04940"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
